@@ -1,0 +1,119 @@
+User
+│
+├── name
+├── registrationNumber
+├── email
+├── password
+├── phone
+├── profileImage
+├── role
+├── isVerified
+├── isActive
+├── lastLogin
+├── verificationToken
+├── verificationTokenExpires
+├── resetPasswordToken
+├── resetPasswordExpires
+├── createdAt
+└── updatedAt
+
+#### Phase 1 : 
+backend/
+│
+├── src/
+│   ├── config/
+│   │    ├── db.js
+│   │    └── config.js
+│   │
+│   ├── controllers/
+│   │    └── auth.controller.js
+│   │
+│   ├── routes/
+│   │    └── auth.routes.js
+│   │
+│   ├── middleware/
+│   │    ├── auth.middleware.js
+│   │    ├── error.middleware.js
+│   │    └── validate.middleware.js
+│   │
+│   ├── models/
+│   │    └── user.model.js
+│   │
+│   ├── services/
+│   │    ├── auth.service.js
+│   │    ├── email.service.js
+│   │    └── token.service.js
+│   │
+│   ├── utils/
+│   │    ├── ApiError.js
+│   │    ├── ApiResponse.js
+│   │    └── generateToken.js
+│   │
+│   ├── app.js
+│   └── server.js
+│
+├── package.json
+├── .env
+└── .gitignore
+
+
+
+Feature-Based (Module) Architecture
+
+Backend/
+│
+├── src/
+│
+│   ├── modules/
+│   │
+│   │   ├── auth/
+│   │   │
+│   │   │── auth.routes.js
+│   │   │── auth.controller.js
+│   │   │── auth.service.js
+│   │   │── auth.validator.js
+│   │   │── auth.middleware.js
+│   │   │── token.service.js
+│   │   │── email.service.js
+│   │   │
+│   │   ├── users/
+│   │   │── user.controller.js
+│   │   │── user.routes.js
+│   │   │── user.service.js
+│   │   │
+│   │   ├── lost-items/
+│   │   │── lostItem.controller.js
+│   │   │── lostItem.routes.js
+│   │   │── lostItem.service.js
+│   │   │── lostItem.validator.js
+│   │   │
+│   │   ├── found-items/
+│   │   │
+│   │   ├── notifications/
+│   │   │
+│   │   ├── claims/
+│   │   │
+│   │   └── admin/
+│   │
+│   ├── models/
+│   │     ├── user.model.js
+│   │     ├── lostItem.model.js
+│   │     ├── foundItem.model.js
+│   │
+│   ├── config/
+│   │     ├── db.js
+│   │     ├── env.js
+│   │     └── cloudinary.js
+│   │
+│   ├── middleware/
+│   │     ├── auth.middleware.js
+│   │     ├── error.middleware.js
+│   │     └── validate.middleware.js
+│   │
+│   ├── utils/
+│   │
+│   ├── app.js
+│   └── server.js
+│
+├── package.json
+└── .env

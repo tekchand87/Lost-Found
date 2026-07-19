@@ -1,0 +1,279 @@
+Phase 0 – Project Ideation
+Goal
+
+Understand the problem before writing a single line of code.
+
+Deliverables
+Problem Statement
+Existing System
+Proposed System
+Objectives
+Scope
+Target Users
+Competitor Analysis
+
+
+
+Phase 1 – Software Requirement Analysis
+Goal
+
+Understand exactly what the system should do.
+
+Deliverables
+Functional Requirements
+Non-Functional Requirements
+User Stories
+Use Cases
+Acceptance Criteria
+Requirement Prioritization
+
+
+Phase 2 – Software Planning
+Goal
+
+Plan the complete project.
+
+Deliverables
+Work Breakdown Structure (WBS)
+Sprint Plan
+Timeline
+Milestones
+Risk Analysis
+Cost Estimation
+Team Roles
+
+
+Phase 3 – Software Architecture
+Goal
+
+Design the entire system before coding.
+
+Deliverables
+High-Level Architecture
+Low-Level Architecture
+Frontend Architecture
+Backend Architecture
+AI Architecture
+Database Architecture
+Deployment Architecture
+Phase 4 – UI/UX Design
+Goal
+
+Design every screen.
+
+Deliverables
+User Flow
+Wireframes
+Figma Design
+Design System
+Color Palette
+Typography
+Components
+
+
+Phase 5 – Database Design
+Goal
+
+Design the database.
+
+Deliverables
+ER Diagram
+Database Schema
+Relationships
+Indexes
+Constraints
+SQL Scripts
+
+
+Phase 6 – API Design
+Goal
+
+Design APIs before implementation.
+
+Deliverables
+REST API Design
+API Documentation
+Request/Response Models
+Error Codes
+Authentication Flow
+Phase 7 – Backend Setup
+Goal
+
+Create backend project.
+
+Deliverables
+FastAPI Setup
+Folder Structure
+Environment Variables
+PostgreSQL Connection
+Logging
+Error Handling
+Phase 8 – Authentication System
+Goal
+
+User Management.
+
+Deliverables
+Register
+Login
+JWT Authentication
+Refresh Token
+Forgot Password
+Email Verification
+User Roles
+Phase 9 – Core Features
+Goal
+
+Develop the main application.
+
+Deliverables
+Upload Lost Item
+Upload Found Item
+Dashboard
+Search
+Filters
+Categories
+Profile
+
+At this stage, the website works without AI.
+
+
+Phase 10 – Image Management
+Goal
+
+Store images efficiently.
+
+Deliverables
+Cloudinary Integration
+Image Compression
+Image Validation
+Multiple Images
+Delete Images
+Phase 11 – AI Engine
+Goal
+
+Make matching intelligent.
+
+Modules
+Text Embeddings
+Image Embeddings
+Similarity Search
+Ranking Algorithm
+Deliverables
+NLP Matching
+Image Matching
+Similarity Score
+Match Recommendation
+Phase 12 – Notification System
+Goal
+
+Inform users about matches.
+
+Deliverables
+Notification Database
+Notification Bell
+Real-Time Notifications
+Email Notifications
+Read/Unread Status
+Phase 13 – Claim Verification
+Goal
+
+Safely return items.
+
+Deliverables
+Claim Request
+Owner Verification
+Finder Approval
+QR Verification
+Claim History
+Phase 14 – Admin Panel
+Goal
+
+Manage the platform.
+
+Deliverables
+User Management
+Item Moderation
+Reports
+Categories
+Dashboard
+Analytics
+Phase 15 – Security
+Goal
+
+Protect the application.
+
+Deliverables
+JWT Security
+Password Hashing
+Rate Limiting
+Input Validation
+SQL Injection Prevention
+XSS Protection
+CORS
+Helmet
+Phase 16 – Testing
+Goal
+
+Ensure quality.
+
+Deliverables
+Unit Testing
+Integration Testing
+API Testing
+UI Testing
+AI Testing
+Performance Testing
+Security Testing
+User Acceptance Testing
+Phase 17 – Deployment
+Goal
+
+Make the project available online.
+
+Deliverables
+Docker
+Docker Compose
+CI/CD
+Frontend Deployment
+Backend Deployment
+Database Deployment
+Domain
+SSL
+Phase 18 – Monitoring & Maintenance
+Goal
+
+Keep the application healthy.
+
+Deliverables
+Logging
+Monitoring
+Error Tracking
+Backup
+Analytics
+Updates
+Phase 19 – Documentation
+Goal
+
+Complete all project documentation.
+
+Deliverables
+SRS
+UML Diagrams
+ER Diagram
+API Documentation
+User Manual
+Admin Manual
+Installation Guide
+Deployment Guide
+Test Cases
+Final Report
+PPT
+
+->> for the backend download  
+download 
+-npm init -y
+-npm install express cors dotenv helmet morgan jsonwebtoken bcryptjs pg prisma @prisma/client multer cloudinary
+
+
+#### -> technology we are using in Backend 

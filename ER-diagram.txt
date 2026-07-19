@@ -1,0 +1,23 @@
+FindIt AI
+│
+├── Authentication
+├── Users
+├── Lost Items
+├── Found Items
+├── AI Matching
+├── Notifications
+├── Claims
+└── Admin
+
+
+1 .Authentication Module
+
+  The authentication module is responsible for:
+
+    Register
+    Login
+    Logout
+    Email Verification
+    Forgot Password
+    Reset Password
+    JWT Authentication
